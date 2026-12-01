@@ -1,0 +1,8 @@
+{
+  "name": "urgb_dashboard",
+  "build": {
+    "libArchive": false,
+    "extraScript": "gen_dashboard.py"
+  },
+  "dependencies": {}
+}

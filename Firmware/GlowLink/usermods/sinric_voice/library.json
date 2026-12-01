@@ -1,0 +1,5 @@
+{
+  "name": "sinric_voice",
+  "build": { "libArchive": false },
+  "dependencies": {}
+}

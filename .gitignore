@@ -1,0 +1,13 @@
+# Build outputs
+.pio/
+build/
+*.bin
+
+# Generated at build time from Firmware/GlowLink/dashboard/ by gen_dashboard.py
+Firmware/GlowLink/usermods/urgb_dashboard/dashboard_page.h
+
+# OS / editor
+Thumbs.db
+desktop.ini
+.DS_Store
+/.vscode/

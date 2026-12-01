@@ -1,0 +1,5 @@
+{
+  "name": "rs485_sync",
+  "build": { "libArchive": false },
+  "dependencies": {}
+}

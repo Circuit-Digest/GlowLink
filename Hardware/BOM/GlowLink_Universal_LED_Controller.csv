@@ -1,0 +1,40 @@
+Name,Description,Quantity
+0.1 µF,CAP CER 0.1UF 50V X7R 0603,13
+220 µF,CAP ALUM 220UF 20% 35V SMD,2
+10 µF,CAP CER 10UF 10V X7S 0805,5
+22 µF,CAP CER 22UF 16V X5R 0805,3
+75 pF,CAP CER 75PF 250V C0G/NP0 0603,1
+BZV55-C11,Zener Diode,1
+Red,LED RED CLEAR 0603 SMD,1
+SS34,Diode Schottky 40 V 3A Surface Mount SMC (DO-214AB),1
+GG0402060R3C2P,TVS DIODE 6.5VWM 15.5VC 0402,2
+Yellow,LED YELLOW CLEAR CHIP SMD,1
+Green,LED GREEN SMD,1
+Blue,LED BLUE 0603 SMD,1
+TB0011-350-03GR,3 Position Wire to Board Terminal Block Horizontal with Board 0.138 (3.50mm) Through Hole,2
+TYPE-C_16PIN_2MD_(073),DC-5V 5A Type C USB,1
+TB0011-350-07GR,7 Position Wire to Board Terminal Block Horizontal with Board 0.138 (3.50mm) Through Hole,1
+10uH,Inductor,1
+ICS-43434,MEMS MIC,1
+MMICT5848-00-012,"27 Hz ~ 18 kHz Digital, I2S Microphone MEMS (Silicon) 1.62 V ~ 1.98 V Omnidirectional (-37dB ±1dB @ 94dB SPL) Solder Pads",1
+AOD403,P-channel MOSFET,1
+CSD17318Q2,"30-V, N channel NexFET™ power MOSFET, single SON 2 mm x 2 mm, 16.9 mOhm",4
+100 kOhms,RES 100K OHM 0.1% 1/16W 0603,6
+511 kOhms,RES 511K OHM 1% 1/10W 0603,1
+10 kOhms,RES 10K OHM 0.1% 1/16W 0603,5
+0 Ohms,RES 0 OHM JUMPER 1/2W 0603,2
+13.3 kOhms,RES SMD 13.3K OHM 0.5% 1/5W 0603,1
+105 kOhms,RES 105K OHM 0.1% 1/16W 0603,1
+1 kOhms,RES SMD 1K OHM 0.5% 1/10W 0603,6
+5.1 kOhms,RES 5.1K OHM 5% 1/10W 0603,2
+22 Ohms,RES 22 OHM 5% 1/8W 0603,4
+120 Ohms,RES SMD 120 OHM 1% 1/8W 0805,1
+100 Ohms,RES 100 OHM 0.1% 1/16W 0603,1
+TS-1088-AR02016,Button,2
+TPS54302DDCR,"4.5-V to 28-V Input, 3-A Output, EMI Friendly Synchronous Step-Down Converter",1
+LT1117IST-3.3#TRPBF,"LT1117 - 800mA Low Dropout Positive Regulators Adjustable and Fixed 2.85V, 3.3V, 5V",1
+AP2112K-1.8TRG1,Linear Voltage Regulator IC Positive Fixed 1 Output 600mA SOT-25,1
+SN74AVC4T774PW,4-bit dual-supply bus transceiver with configurable voltage-level shifting and 3-state outputs,1
+ESP32-S3-MINI-1-N4R2,"Bluetooth, WiFi 802.11b/g/n, Bluetooth v5.0 Transceiver Module 2.4GHz PCB Trace Surface Mount",1
+MAX3485CSA+T,"3.3V Powered, 10Mbps and Slew-Rate Limited, True RS-485/RS-422 Transceivers",1
+SN74AHCT1G125DBVR,Single 4.5-V to 5.5-V buffer with TTL-compatible CMOS inputs and 3-state outputs,1
