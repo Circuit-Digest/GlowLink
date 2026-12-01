@@ -1,40 +1,40 @@
-Name,Description,Quantity
-0.1 µF,CAP CER 0.1UF 50V X7R 0603,13
-220 µF,CAP ALUM 220UF 20% 35V SMD,2
-10 µF,CAP CER 10UF 10V X7S 0805,5
-22 µF,CAP CER 22UF 16V X5R 0805,3
-75 pF,CAP CER 75PF 250V C0G/NP0 0603,1
-BZV55-C11,Zener Diode,1
-Red,LED RED CLEAR 0603 SMD,1
-SS34,Diode Schottky 40 V 3A Surface Mount SMC (DO-214AB),1
-GG0402060R3C2P,TVS DIODE 6.5VWM 15.5VC 0402,2
-Yellow,LED YELLOW CLEAR CHIP SMD,1
-Green,LED GREEN SMD,1
-Blue,LED BLUE 0603 SMD,1
-TB0011-350-03GR,3 Position Wire to Board Terminal Block Horizontal with Board 0.138 (3.50mm) Through Hole,2
-TYPE-C_16PIN_2MD_(073),DC-5V 5A Type C USB,1
-TB0011-350-07GR,7 Position Wire to Board Terminal Block Horizontal with Board 0.138 (3.50mm) Through Hole,1
-10uH,Inductor,1
-ICS-43434,MEMS MIC,1
-MMICT5848-00-012,"27 Hz ~ 18 kHz Digital, I2S Microphone MEMS (Silicon) 1.62 V ~ 1.98 V Omnidirectional (-37dB ±1dB @ 94dB SPL) Solder Pads",1
-AOD403,P-channel MOSFET,1
-CSD17318Q2,"30-V, N channel NexFET™ power MOSFET, single SON 2 mm x 2 mm, 16.9 mOhm",4
-100 kOhms,RES 100K OHM 0.1% 1/16W 0603,6
-511 kOhms,RES 511K OHM 1% 1/10W 0603,1
-10 kOhms,RES 10K OHM 0.1% 1/16W 0603,5
-0 Ohms,RES 0 OHM JUMPER 1/2W 0603,2
-13.3 kOhms,RES SMD 13.3K OHM 0.5% 1/5W 0603,1
-105 kOhms,RES 105K OHM 0.1% 1/16W 0603,1
-1 kOhms,RES SMD 1K OHM 0.5% 1/10W 0603,6
-5.1 kOhms,RES 5.1K OHM 5% 1/10W 0603,2
-22 Ohms,RES 22 OHM 5% 1/8W 0603,4
-120 Ohms,RES SMD 120 OHM 1% 1/8W 0805,1
-100 Ohms,RES 100 OHM 0.1% 1/16W 0603,1
-TS-1088-AR02016,Button,2
-TPS54302DDCR,"4.5-V to 28-V Input, 3-A Output, EMI Friendly Synchronous Step-Down Converter",1
-LT1117IST-3.3#TRPBF,"LT1117 - 800mA Low Dropout Positive Regulators Adjustable and Fixed 2.85V, 3.3V, 5V",1
-AP2112K-1.8TRG1,Linear Voltage Regulator IC Positive Fixed 1 Output 600mA SOT-25,1
-SN74AVC4T774PW,4-bit dual-supply bus transceiver with configurable voltage-level shifting and 3-state outputs,1
-ESP32-S3-MINI-1-N4R2,"Bluetooth, WiFi 802.11b/g/n, Bluetooth v5.0 Transceiver Module 2.4GHz PCB Trace Surface Mount",1
-MAX3485CSA+T,"3.3V Powered, 10Mbps and Slew-Rate Limited, True RS-485/RS-422 Transceivers",1
-SN74AHCT1G125DBVR,Single 4.5-V to 5.5-V buffer with TTL-compatible CMOS inputs and 3-state outputs,1
+﻿Value,Manufacturer,DigiKey Part Number,DigiKey Link,Datasheet link,Quantity
+0.1 µF,KEMET,399-C0603C104K5RAC7411CT-ND,https://www.digikey.in/en/products/detail/kemet/C0603C104K5RAC7411/3317013,https://yageogroup.com/content/datasheet/asset/file/KEM_C1002_X7R_SMD,13
+220 µF,Chinsan (Elite),4191-CES1V221MCB08A5CT-ND,https://www.digikey.in/en/products/detail/chinsan-elite/CES1V221MCB08A5/16497396,https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2498/CES%20Series.pdf,2
+10 µF,Samsung Electro-Mechanics,1276-6685-1-ND,https://www.digikey.in/en/products/detail/samsung-electro-mechanics/CL21Y106KPQVPNE/5961169,https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/41/CL21Y106KPQVPNE_Spec.pdf,5
+22 µF,Samsung Electro-Mechanics,1276-7092-1-ND,https://www.digikey.in/en/products/detail/samsung-electro-mechanics/CL21A226KOQNNNG/3894433,https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2158/CL21A226KOQNNNG_Spec.pdf,3
+75 pF,KYOCERA AVX,478-600S750FT250XT4KCT-ND,https://www.digikey.in/en/products/detail/kyocera-avx/600S750FT250XT4K/3905239,https://datasheets.kyocera-avx.com/600S.pdf,1
+BZV55-C11,Nexperia,1727-4960-1-ND,https://www.digikey.in/en/products/detail/nexperia-usa-inc/BZV55-C11-115/1155542,https://assets.nexperia.com/documents/data-sheet/BZV55_SER.pdf,1
+LED Red 0603,Würth Elektronik,732-150060RS75020CT-ND,https://www.digikey.in/en/products/detail/w%C3%BCrth-elektronik/150060RS75020/10468240,https://www.we-online.com/catalog/datasheet/150060RS75020.pdf,1
+SS34,onsemi,SS34FSCT-ND,https://www.digikey.in/en/products/detail/onsemi/SS34/1052384,https://www.onsemi.com/download/data-sheet/pdf/ss39-d.pdf,1
+GG0402060R3C2P,KYOCERA AVX,478-GG0402060R3C2PCT-ND,https://www.digikey.in/en/products/detail/kyocera-avx/GG0402060R3C2P/13557242,https://datasheets.kyocera-avx.com/AVX-GiGuard.pdf,2
+LED Yellow 0603,SunLED,1497-1192-1-ND,https://www.digikey.in/en/products/detail/sunled/XZMYK53W-3/4745799,https://www.sunledusa.com/products/spec/XZMYK53W-3.pdf,1
+LED Green 0603,Citizen,1642-CL-196YG-CD-TCT-ND,https://www.digikey.in/en/products/detail/citizen/CL-196YG-CD/6005905,https://ce.citizen.co.jp/up_img/product/zzOM8tpTLfGL/CL-196_e.pdf,1
+LED Blue 0603,Vishay Semiconductor Opto Division,VLMB1300-GS08CT-ND,https://www.digikey.in/en/products/detail/vishay-semiconductor-opto-division/VLMB1300-GS08/3025494,https://www.vishay.com/docs/82437/vlmo1300.pdf,1
+TB0011-350-03GR,Same Sky (formerly CUI Devices),2223-TB0011-350-03GR-ND,https://www.digikey.in/en/products/detail/same-sky-formerly-cui-devices/TB0011-350-03GR/27804498,https://www.sameskydevices.com/product/resource/tb0011-350.pdf,2
+USB4105-GF-A-060,GCT,2073-USB4105-GF-A-060CT-ND,https://www.digikey.in/en/products/detail/gct/USB4105-GF-A-060/14559036,https://gct.co/files/specs/usb4105-spec.pdf,1
+TB0011-350-07GR,Same Sky (formerly CUI Devices),2223-TB0011-350-07GR-ND,https://www.digikey.in/en/products/detail/same-sky-formerly-cui-devices/TB0011-350-07GR/27804488,https://www.sameskydevices.com/product/resource/tb0011-350.pdf,1
+10 µH,Sunlord,3442-MWSA0603S-100MTCT-ND,https://www.digikey.in/en/products/detail/shenzhen-sunlord-electronics-co-ltd/MWSA0603S-100MT/14120306,https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2905/MWSA-S_Series_DS.pdf,1
+ICS-43434,TDK InvenSense,1428-1066-1-ND,https://www.digikey.in/en/products/detail/tdk-invensense/ICS-43434/6140298,https://invensense.tdk.com/download-pdf/ics-43434-datasheet/,1
+MMICT5848-00-012,TDK InvenSense,1428-MMICT5848-00-012CT-ND,https://www.digikey.in/en/products/detail/tdk-invensense/MMICT5848-00-012/18634578,https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/8902/MMMICT5848-00-012.pdf,1
+AOD403,Alpha & Omega Semiconductor,785-1101-1-ND,https://www.digikey.in/en/products/detail/alpha-omega-semiconductor-inc/AOD403/1855873,https://aosmd.com/res/data_sheets/AOD403.pdf,1
+CSD17318Q2,Texas Instruments,296-49599-1-ND,https://www.digikey.in/en/products/detail/texas-instruments/CSD17318Q2/7593912,https://www.ti.com/lit/ds/symlink/csd17318q2.pdf,4
+100 kΩ,Stackpole Electronics,RNCS0603BKE100KCT-ND,https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RNCS0603BKE100K/1708835,https://www.seielect.com/catalog/SEI-RNCS.pdf,6
+511 kΩ,YAGEO,311-511KHRCT-ND,https://www.digikey.in/en/products/detail/yageo/RC0603FR-07511KL/727288,https://yageogroup.com/content/datasheet/asset/file/PYU-RC_GROUP_51_ROHS_L,1
+10 kΩ,Stackpole Electronics,RNCS0603BKE10K0CT-ND,https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RNCS0603BKE10K0/1708836,https://www.seielect.com/catalog/SEI-RNCS.pdf,5
+0 Ω,YAGEO,YAG5757CT-ND,https://www.digikey.in/en/products/detail/yageo/PA0603-R-070RL/8255972,https://www.yageogroup.com/content/Resource%20Library/Datasheet/PYU-PA_JUMPER_L_51_ROHS.pdf,2
+13.3 kΩ,Panasonic Industry,P20410CT-ND,https://www.digikey.in/en/products/detail/panasonic-industry/ERJ-PB3D1332V/6213193,https://industrial.panasonic.com/cdbs/www-data/pdf/RDM0000/AOA0000C328.pdf,1
+105 kΩ,Stackpole Electronics,738-RNCS0603BKE105KCT-ND,https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RNCS0603BKE105K/6238477,https://www.seielect.com/catalog/SEI-RNCS.pdf,1
+1 kΩ,YAGEO,YAG2115CT-ND,https://www.digikey.in/en/products/detail/yageo/AT0603DRD071KL/5138634,https://yageogroup.com/content/datasheet/asset/file/PYU-AT_51_ROHS_L,6
+5.1 kΩ,Stackpole Electronics,738-RMCF0603JG5K10CT-ND,https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RMCF0603JG5K10/1712287,https://www.seielect.com/catalog/SEI-RMCF_RMCP.pdf,2
+22 Ω,KOA Speer Electronics,2019-RK73B1JTTD220JCT-ND,https://www.digikey.in/en/products/detail/koa-speer-electronics-inc/RK73B1JTTD220J/9844708,https://www.koaspeer.com/pdfs/RK73B.pdf,4
+120 Ω,Panasonic Industry,P120CCT-ND,https://www.digikey.in/en/products/detail/panasonic-industry/ERJ-6ENF1200V/1746457,https://industrial.panasonic.com/cdbs/www-data/pdf/RDA0000/AOA0000C304.pdf,1
+100 Ω,Stackpole Electronics,RNCS0603BKE100RCT-ND,https://www.digikey.in/en/products/detail/stackpole-electronics-inc/RNCS0603BKE100R/1799988,https://www.seielect.com/catalog/SEI-RNCS.pdf,1
+B3U-1100P,Omron (Aratas),SW1021CT-ND,https://www.digikey.in/en/products/detail/aratas-formerly-omron-components/B3U-1100P/1534339,https://omronfs.omron.com/en_US/ecb/products/pdf/en-b3u.pdf,2
+TPS54302DDCR,Texas Instruments,296-46237-1-ND,https://www.digikey.in/en/products/detail/texas-instruments/TPS54302DDCR/6572466,https://www.ti.com/lit/ds/symlink/tps54302.pdf,1
+LT1117IST-3.3#TRPBF,Analog Devices,LT1117IST-3.3#TRPBFCT-ND,https://www.digikey.in/en/products/detail/analog-devices-inc/LT1117IST-3-3-TRPBF/958953,https://www.analog.com/media/en/technical-documentation/data-sheets/1117fd.pdf,1
+AP2112K-1.8TRG1,Diodes Incorporated,AP2112K-1.8TRG1DICT-ND,https://www.digikey.in/en/products/detail/diodes-incorporated/AP2112K-1-8TRG1/4470745,https://www.diodes.com/assets/Datasheets/AP2112.pdf,1
+SN74AVC4T774PW,Texas Instruments,296-23611-5-ND,https://www.digikey.in/en/products/detail/texas-instruments/SN74AVC4T774PW/1902129,https://www.ti.com/lit/ds/symlink/sn74avc4t774.pdf,1
+ESP32-S3-MINI-1-N4R2,Espressif Systems,1965-ESP32-S3-MINI-1-N4R2CT-ND,https://www.digikey.in/en/products/detail/espressif-systems/ESP32-S3-MINI-1-N4R2/22597234,https://www.espressif.com/sites/default/files/documentation/esp32-s3-mini-1_mini-1u_datasheet_en.pdf,1
+MAX3485CSA+T,Analog Devices (Maxim Integrated),MAX3485CSA+CT-ND,https://www.digikey.in/en/products/detail/analog-devices-inc-maxim-integrated/MAX3485CSA-T/1703654,https://www.analog.com/media/en/technical-documentation/data-sheets/max3483-max3491.pdf,1
+SN74AHCT1G125DBVR,Texas Instruments,296-4708-1-ND,https://www.digikey.in/en/products/detail/texas-instruments/SN74AHCT1G125DBVR/376028,https://www.ti.com/lit/ds/symlink/sn74ahct1g125.pdf,1

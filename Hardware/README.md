@@ -6,7 +6,7 @@ Manufacturing files for the GlowLink Universal LED Controller, licensed under th
 |---|---|
 | [`Schematic/`](Schematic/) | `GlowLink.pdf`, the full schematic |
 | [`Gerber/`](Gerber/) | Gerber (RS-274X) and Excellon drill files, exported from Altium Designer |
-| [`BOM/`](BOM/) | Bill of materials: `.csv` (value, description, quantity) and an interactive `.html` BOM (open it in a browser to see where each part sits on the board) |
+| [`BOM/`](BOM/) | Bill of materials: `.csv` and `.xlsx` (value, manufacturer, DigiKey part number and link, datasheet link, quantity; the `.xlsx` has clickable links) and an interactive `.html` BOM (open it in a browser to see where each part sits on the board) |
 
 ## Gerber files
 

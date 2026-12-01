@@ -34,7 +34,7 @@ GlowLink/
 ├── Hardware/                  # Manufacturing files
 │   ├── Schematic/             # GlowLink.pdf
 │   ├── Gerber/                # Gerber and drill files, 2-layer board
-│   └── BOM/                   # BOM as CSV and interactive HTML
+│   └── BOM/                   # BOM as CSV, Excel and interactive HTML
 │
 ├── Firmware/                  # Everything that runs on the board
 │   └── GlowLink/              # The complete firmware: one PlatformIO project
